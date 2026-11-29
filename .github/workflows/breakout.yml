@@ -1,8 +1,8 @@
 name: generate breakout svg
 on:
   schedule:
-    - cron: "0 */24 * * *"   # обновление каждые 24 часа
-  workflow_dispatch:          # поддержка ручного запуска
+    - cron: "0 */24 * * *"
+  workflow_dispatch:
 
 jobs:
   generate-svg:
@@ -17,7 +17,7 @@ jobs:
       - name: generate SVG
         uses: cyprieng/github-breakout@v1
         with:
-          github_username: ${{ github.repository_owner }}
+          github_username: amvchillsad
 
       - name: Move generated SVGs to temp
         run: |
